@@ -1,3 +1,6 @@
+* [Overview](#overview)
+* [Argument Descriptions](#argument-descriptions)
+
 ## Overview
 
 > For the Foggfile, please see: [Foggfile](https://github.com/Badgerati/Fogg/wiki/Foggfile)
@@ -46,6 +49,8 @@ Once called, Fogg we do the following with the above template and command argume
 * A Virtual Machine called `basic-vm1` will then be deployed under the `basic-vm1-snet` Subnet
 
 As you can see, Fogg does quite a lot for you from a small template.
+
+## Argument Descriptions
 
 In general, here are what the arguments on the command mean. This covers all the possible arguments, including ones not used above:
 
