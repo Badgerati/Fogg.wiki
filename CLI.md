@@ -46,6 +46,7 @@ Once called, Fogg we do the following with the above template and command argume
 * Create a Storage Account called `basicstdsa` (or `basic-std-sa` for Standard Storage)
 * Create a Virtual Network called `basic-vnet` for address `10.1.0.0/16`
 * Create a Network Security Group (`basic-vm1-nsg`) and Subnet (`basic-vm1-snet`) for address `10.1.0.0/24`
+* Create an Availability Set called `basic-vm-as`
 * A Virtual Machine called `basic-vm1` will then be deployed under the `basic-vm1-snet` Subnet
 
 As you can see, Fogg does quite a lot for you from a small template.
@@ -59,12 +60,15 @@ In general, here are what the arguments on the command mean. This covers all the
 | Argument | Type | Description |
 | -------- | ---- | ----------- |
 | FoggfilePath | String | Path to a Foggfile, can be absolute or relative |
+| IgnoreCores | Switch | Fogg will ensure your template don't exist the Azure core limit for your subscription. `-IgnoreCores` will run the check and report for you, but ignore the result |
 | Location | String | The location of where the VMs, etc. will be deployed (ie, westeurope) |
 | ResourceGroupName | String | The name of the Resource Group you wish to create or use in Azure |
 | SubscriptionCredentials | PSCredential | This is your Azure Subscription credentials, to allow Fogg to create and deploy in Azure. These credentials will only work for Organisational/Work accounts - NOT Personal ones |
 | SubnetAddresses | Map | This is a map of subnet addresses for VMs (ie, @{'web'='10.1.0.0/24'}). The key is the tag name of the VM, and there must be a subnet for each VM section in you template. You can pass more subnets than you have VMs (for linking/firewalling to existing ones), as these can be referenced in firewalls as "@{subnet|jump}" for example if you pass "@{'jump'='10.1.99.0/24'}" |
 | SubscriptionName | String | The name of the Subscription you are using in Azure |
-| TemplatePath | String | Ppath to your Fogg template file, can be absolute or relative |
+| TemplatePath | String | Path to your Fogg template file, can be absolute or relative |
+| Validate | Switch | Tells Fogg to only run validation over the Foggfile and template files |
+| Version | Switch | Simply displays the current version of Fogg |
 | VMCredentials | PSCredential | This is the administrator credentials that will be used to create each VM. They are the credentials that you would use to login to the admin account after a VM has been created (ie, to remote onto a VM) |
 | VNetAddress | String | Used when creating a new Virtual Network, this is the address prefix (ie, 10.1.0.0/16) |
 | VNetName | String | Paired with VNetResourceGroupName, if passed will use an existing Virtual Network in Azure |
@@ -72,4 +76,4 @@ In general, here are what the arguments on the command mean. This covers all the
 
 > If you do not supply a SubscriptionName, SubscriptionCredentials or VMCredentials then Fogg will request you to imput them before it can proceed
 
-> You can pass either a VNetAddress OR a VNetName+VNetResourceGroupName. You do not have to pass all 3 arguments
+> You can pass either a VNetAddress OR a VNetName + VNetResourceGroupName. You do not have to pass all 3 arguments
