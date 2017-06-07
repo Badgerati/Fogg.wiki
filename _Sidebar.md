@@ -7,5 +7,8 @@
 * **Getting Started**
   * **[CLI](https://github.com/Badgerati/Fogg/wiki/CLI)**
   * **[Foggfile](https://github.com/Badgerati/Fogg/wiki/Foggfile)**
-  * **[Provisioners](https://github.com/Badgerati/Fogg/wiki/Provisioners)**
-  * **[Templates]**
+  * **[Template Structure](https://github.com/Badgerati/Fogg/wiki/Template-Structure)**
+    * **Template**
+    * **[Provisioners](https://github.com/Badgerati/Fogg/wiki/Provisioners)**
+    * **Firewall Rules**
+    * **OS**
