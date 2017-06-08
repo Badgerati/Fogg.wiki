@@ -11,4 +11,4 @@
     * **Template**
     * **[Provisioners](https://github.com/Badgerati/Fogg/wiki/Provisioners)**
     * **Firewall Rules**
-    * **OS**
+    * **[OS](https://github.com/Badgerati/Fogg/wiki/OS)**

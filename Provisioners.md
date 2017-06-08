@@ -1,8 +1,8 @@
 * [Overview](#overview)
-    * [Quick Example](#quick-example)
+  * [Quick Example](#quick-example)
 * [PowerShell DSC](#powershell-dsc)
 * [Custom Scripts](#custom-scripts)
-    * [Parameters](#parameters)
+  * [Parameters](#parameters)
 * [Chocolatey](#chocolatey)
 * [Inbuilt Scripts](#inbuilt-scripts)
 
