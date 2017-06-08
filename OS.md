@@ -4,7 +4,7 @@
 
 ## Overview
 
-The OS section is where you define the OS type, size, offer and SKUs of your virtual machines. You can fine the OS in two ways: globally and locally.
+The OS section is where you define the OS type, size, offer and SKUs of your virtual machines. You can define the OS in two ways: globally and locally.
 
 In general, the OS section is layed out as follows:
 

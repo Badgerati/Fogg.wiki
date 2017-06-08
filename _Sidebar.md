@@ -10,5 +10,5 @@
   * **[Template Structure](https://github.com/Badgerati/Fogg/wiki/Template-Structure)**
     * **Template**
     * **[Provisioners](https://github.com/Badgerati/Fogg/wiki/Provisioners)**
-    * **Firewall Rules**
+    * **[Firewall Rules](https://github.com/Badgerati/Fogg/wiki/Firewall-Rules)**
     * **[OS](https://github.com/Badgerati/Fogg/wiki/OS)**
