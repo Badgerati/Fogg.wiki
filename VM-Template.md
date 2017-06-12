@@ -1,7 +1,7 @@
 * [Overview](#overview)
 * [Examples](#examples)
   * [One VM with RDP](#one-vm-with-rdp)
-  * [Load Balancer Web Servers](#load-balanced-web-servers)
+  * [Load Balanced Web Servers](#load-balanced-web-servers)
 
 ## Overview
 
@@ -73,7 +73,7 @@ The following VM template will deploy 1 VM, with remoting enabled and the RDP po
 }
 ```
 
-### Load Balancer Web Servers
+### Load Balanced Web Servers
 
 The following VM template will deploy 3 VMs. They will all have IIS and .NET installed, with the HTTP port allowed outbound.
 All of the VMs will also be automatically load balanced for you.
