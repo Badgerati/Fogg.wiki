@@ -1,4 +1,7 @@
 * [Overview](#overview)
+* [Examples](#examples)
+  * [One VM with RDP](#one-vm-with-rdp)
+  * [Load Balancer Web Servers](#load-balanced-web-servers)
 
 ## Overview
 
@@ -32,3 +35,77 @@ Below are the properties that are used in defining the `VM` template object
 | type | string | yes | Specifies the type of template object, can be either `vm`or `vpn` |
 | useLoadBalancer | boolean | no | *Default*: `true`. Whether or not the VMs should be load balanced |
 | usePublicIP | boolean | no | Whether or not the VMs should have a public IP address |
+
+## Examples
+
+The following are a couple of simple examples of VM templates.
+
+### One VM with RDP
+
+The following VM template will deploy 1 VM, with remoting enabled and the RDP port open. It will also have a public IP address.
+
+> If you want more than 1 VM, just increase the count value!
+
+```json
+{
+    "template": [
+        {
+            "type": "vm",
+            "tag": "example",
+            "count": 1,
+            "usePublicIP": true,
+            "provisioners": [ "remoting" ],
+            "os": {
+                "size": "Standard_DS1_v2",
+                "type": "Windows",
+                "publisher": "MicrosoftWindowsServer",
+                "offer": "WindowsServer",
+                "skus": "2016-Datacenter"
+            },
+            "firewall": {
+                "rdp|in": true
+            }
+        }
+    ],
+    "provisioners": {
+        "remoting": "dsc: @{remoting}"
+    }
+}
+```
+
+### Load Balancer Web Servers
+
+The following VM template will deploy 3 VMs. They will all have IIS and .NET installed, with the HTTP port allowed outbound.
+All of the VMs will also be automatically load balanced for you.
+
+> Remember: when load balancing the `"port"` property is required
+
+```json
+{
+    "template": [
+        {
+            "type": "vm",
+            "tag": "web",
+            "count": 3,
+            "port": 80,
+            "usePublicIP": true,
+            "provisioners": [ "web-server" ],
+            "os": {
+                "size": "Standard_DS1_v2",
+                "type": "Windows",
+                "publisher": "MicrosoftWindowsServer",
+                "offer": "WindowsServer",
+                "skus": "2016-Datacenter"
+            },
+            "firewall": {
+                "http|out": true
+            }
+        }
+    ],
+    "provisioners": {
+        "web-server": "dsc: @{web-server}"
+    }
+}
+```
+
+> Try navigating to `http://<public-ip>`, and you'll see the default IIS webpage
