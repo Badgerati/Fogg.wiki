@@ -1,4 +1,5 @@
 * [Overview](#overview)
+  * [Properties](#properties)
 * [Global](#global)
 * [Local](#local)
 
@@ -17,6 +18,18 @@ In general, the OS section is layed out as follows:
     "skus": "2016-Datacenter"
 }
 ```
+
+### Properties
+
+Below are the properties that are used in defining the `os` object - both globally and locally
+
+| Name | Type | Required | Description |
+| ---- | ---- | -------- | ----------- |
+| offer | string | yes | The Offer to use with the Publisher; such as `WindowsServer` or `SQL2016SP1-WS2016` |
+| publisher | string | yes | The Publisher of the Offer and SKUs; such as `MicorsoftWindowsServer` or `MicrosoftSQLServer` |
+| size | string | yes | The size of the VM; such as `Standard_DS1_v2` |
+| skus | string | yes | The SKUs to use with the Publisher and Offer; such as `2016-Datacenter` or `Standard` (for SQL Server) |
+| type | string | yes | The type of OS for a VM. Can be either `Windows` or `Linux` |
 
 ## Global
 

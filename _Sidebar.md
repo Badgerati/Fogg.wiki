@@ -9,6 +9,8 @@
   * **[Foggfile](https://github.com/Badgerati/Fogg/wiki/Foggfile)**
   * **[Template Structure](https://github.com/Badgerati/Fogg/wiki/Template-Structure)**
     * **Template**
+      * **[VM](https://github.com/Badgerati/Fogg/wiki/VM-Template)**
+      * **[VPN](https://github.com/Badgerati/Fogg/wiki/VPN-Template)**
     * **[Provisioners](https://github.com/Badgerati/Fogg/wiki/Provisioners)**
     * **[Firewall Rules](https://github.com/Badgerati/Fogg/wiki/Firewall-Rules)**
     * **[OS](https://github.com/Badgerati/Fogg/wiki/OS)**

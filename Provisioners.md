@@ -1,10 +1,11 @@
 * [Overview](#overview)
-  * [Quick Example](#quick-example)
 * [PowerShell DSC](#powershell-dsc)
 * [Custom Scripts](#custom-scripts)
   * [Parameters](#parameters)
 * [Chocolatey](#chocolatey)
 * [Inbuilt Scripts](#inbuilt-scripts)
+  * [DSC](#dsc)
+  * [Custom](#custom)
 
 ## Overview
 
@@ -174,12 +175,18 @@ You'll notice that the path to a script has been replaced with `@{web-server}`. 
 
 The following are a list of inbuilt scripts:
 
-* DSC
-  * `file-server`: Installs File Server, DFS Namespace/replication and Resource Manager roles
-  * `remoting`: Enables RDP remoting onto the provisioned VM
-  * `web-server`: Installs the IIS role and all Management sub-features, as well a .NET Framework
+### DSC
 
-* Custom
-  * `enable-winrm`: Enabled PSRemoting, sets-up the WinRM port on the Windows Firewall, and configures WinRM with a self-signed certificate
-  * `sql-firewall-ports`: Configures the Windows Firewall with inbound SQL ports 1433-1434
-  * `sql-mixed-auth`: Enables mixed SQL Authentication on a SQL Server (most times requries a restart)
+| Name | Description |
+| ---- | ----------- |
+| file-server | Installs File Server, DFS Namespace/replication and Resource Manager roles |
+| remoting | Enables RDP remoting onto the provisioned VM |
+| web-server | Installs the IIS role and all Management sub-features, as well a .NET Framework |
+
+### Custom
+
+| Name | Description |
+| ---- | ----------- |
+| enable-winrm | Enabled PSRemoting, sets-up the WinRM port on the Windows Firewall, and configures WinRM with a self-signed certificate |
+| sql-firewall-ports | Configures the Windows Firewall with inbound SQL ports 1433-1434 |
+| sql-mixed-auth | Enables mixed SQL Authentication on a SQL Server (most times requries a restart) |

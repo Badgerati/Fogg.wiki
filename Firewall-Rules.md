@@ -1,4 +1,6 @@
 * [Overview](#overview)
+  * [Properties](#properties)
+  * [Subnet Placeholder](#subnet-placeholders)
 * [Global](#global)
 * [Local](#local)
 * [Inbuilt](#inbuilt)
@@ -35,13 +37,17 @@ In general the firewall object looks as follows, with inner inbound and outbound
 
 > The priority values must be between 100 and 4095. 3500-4000 are reserved for inbuilt Fogg rules, so try and avoid those priorities as well
 
-Each of the inbound and outbound objects are created using the following properties:
+### Properties
 
-* **name**: This is the name the rule with have within the NSG. The name should be unique for the in/outbound type
-* **priority**: The priority of the rule in the NSG. (see the note above about the values)
-* **source**: This is the IP/CIDR and port source address for the rule
-* **destination**: This is the IP/CIDR and port destination address for the rule
-* **access**: Whether you want the rule to `Allow` or `Deny`
+Below are the properties that are used in defining the the `inbound` and `outbound` objects of the `firewall` object - both globally and locally
+
+| Name | Type | Required | Description |
+| ---- | ---- | -------- | ----------- |
+| access | string | yes | Whether you want the rule to `Allow` or `Deny` |
+| destination | string | yes | This is the IP/CIDR and port destination address for the rule |
+| name | string | yes | The name the rule with have within the NSG. The name should be unique for the in/outbound type |
+| priority | int | yes | The priority of the rule in the NSG. Must be between 100-4095. 3500-4000 are reserved for inbuilt rules, try and avoid those priority values |
+| source | string | yes | This is the IP/CIDR and port source address for the rule |
 
 ### Subnet Placeholders
 
