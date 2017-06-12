@@ -22,9 +22,9 @@ Below are the properties that are used in defining the `VM` template object
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |
-| count | int | yes | The number of VMs to deploy for thie template; must be greater than or equal to 1 |
-| firewall | firewall object | no | The local inbound/outbound firewall rules for the current VM template |
-| os | OS object | no | The local OS object for this VM template. *Note*: not required if a global OS object is present and appropriate |
+| count | int | yes | The number of VMs to deploy for the template; must be greater than or equal to 1 |
+| firewall | [firewall object](https://github.com/Badgerati/Fogg/wiki/Firewall-Rules) | no | The local inbound/outbound firewall rules for the current VM template |
+| os | [OS object](https://github.com/Badgerati/Fogg/wiki/OS) | no (when global `os` object defined) | The local OS object for this VM template. *Note*: not required if a global OS object is present and appropriate |
 | port | int | no | The port the VMs are to be load balancer against. *Note*: Only required if `count` > `1` and `useLoadBalancer` is `true` or not supplied |
 | provisioners | string array | no | A string array of provisioner keys, that will be run in order given to provisioner each VM |
 | tag | string | yes | The tag-name of this VM template. ie, if `core` then VMs deployed will have the name `[rg-name]-core[index]` |
