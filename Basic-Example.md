@@ -44,6 +44,8 @@ This will tell Fogg to use the above template against your Subscription in Azure
 * Create a Virtual Network called `basic-vnet` for address `10.1.0.0/16`
 * Create a Network Security Group (`basic-vm1-nsg`) and Subnet (`basic-vm1-snet`) for address `10.1.0.0/24`
 * Create an Availability Set called `basic-vm-as`
+* Create a Network Interface Card called `basic-vm1-nic`
+* Create a Public IP address called `basic-vm1-pip`, and assign it to the NIC
 * A Virtual Machine called `basic-vm1` will then be deployed under the `basic-vm1-snet` Subnet
 
 To create a Foggfile of the above, stored at the root of the repo (can be else where as a `-FoggfilePath` can be supplied), would look like the folllowing:

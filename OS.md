@@ -21,7 +21,7 @@ In general, the OS section is layed out as follows:
 
 ### Properties
 
-Below are the properties that are used in defining the `os` object - both globally and locally
+Below are the properties that are used when defining an `os` object - both globally and locally
 
 | Name | Type | Required | Description |
 | ---- | ---- | -------- | ----------- |

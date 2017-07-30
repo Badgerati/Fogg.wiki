@@ -7,6 +7,7 @@
 * **Getting Started**
   * **[CLI](https://github.com/Badgerati/Fogg/wiki/CLI)**
   * **[Foggfile](https://github.com/Badgerati/Fogg/wiki/Foggfile)**
+  * **[Results Output](https://github.com/Badgerati/Fogg/wiki/Results-Output)**
   * **[Template Structure](https://github.com/Badgerati/Fogg/wiki/Template-Structure)**
     * **Template**
       * **[VM](https://github.com/Badgerati/Fogg/wiki/VM-Template)**

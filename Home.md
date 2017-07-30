@@ -27,6 +27,9 @@ Fogg is still in Beta, so there may be bugs or changes to prior features that br
   * Public IP addresses for your VMs/Load Balancers
   * VPN Gateways for site-to-site and point-to-site connections
 * Immediate feedback if your template is about to exceed the core limit in a location
+* Returns an object containing the information of what was deployed
+* Ability to append new VMs rather than always creating and updating the same ones
+* Add additional data drives to VMs and add them as new partitions
 
 ## Requirements
 

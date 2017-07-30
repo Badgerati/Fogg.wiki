@@ -188,5 +188,6 @@ The following are a list of inbuilt scripts:
 | Name | Description |
 | ---- | ----------- |
 | enable-winrm | Enabled PSRemoting, sets-up the WinRM port on the Windows Firewall, and configures WinRM with a self-signed certificate |
+| file-access | Altering permissions on files/folders.<br/> **Parameters**: Path, User, Access Level, Allow/Deny <br/> **Example**: "file-access: c:\inetpub \| IIS_IUSRS \| FullControl \| Allow" |
 | sql-firewall-ports | Configures the Windows Firewall with inbound SQL ports 1433-1434 |
 | sql-mixed-auth | Enables mixed SQL Authentication on a SQL Server (most times requries a restart) |

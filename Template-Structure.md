@@ -42,3 +42,5 @@ In general, this will look like the following:
 > The `"pretag"` allows you to override the default naming from Fogg. If you ran the above template for a Resource Group called `fogg-wiki-rg`, then the VM created would be called `fogg-wiki-example-vm1` - which is a bit of a mouth full! The pretag will override this so it'd now be `wiki-example-vm1`
 
 Most times, the only sections you'll need will be the `template` and `provisioners` sections.
+
+Once a template has been run, Fogg will return a [Results Object](https://github.com/Badgerati/Fogg/wiki/Results-Output) that contains information about what Fogg just deployed.

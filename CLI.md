@@ -62,6 +62,7 @@ In general, here are what the arguments on the command mean. This covers all the
 | FoggfilePath | String | Path to a Foggfile, can be absolute or relative |
 | IgnoreCores | Switch | Fogg will ensure your template don't exist the Azure core limit for your subscription. `-IgnoreCores` will run the check and report for you, but ignore the result |
 | Location | String | The location of where the VMs, etc. will be deployed (ie, westeurope) |
+| NoOutput | Switch | Tells Fogg not to return the resulant object containing information about what was just deployed |
 | ResourceGroupName | String | The name of the Resource Group you wish to create or use in Azure |
 | SubscriptionCredentials | PSCredential | This is your Azure Subscription credentials, to allow Fogg to create and deploy in Azure. These credentials will only work for Organisational/Work accounts - NOT Personal ones |
 | SubnetAddresses | Map | This is a map of subnet addresses for VMs (ie, @{'web'='10.1.0.0/24'}). The key is the tag name of the VM, and there must be a subnet for each VM section in you template. You can pass more subnets than you have VMs (for linking/firewalling to existing ones), as these can be referenced in firewalls as "@{subnet|jump}" for example if you pass "@{'jump'='10.1.99.0/24'}" |
