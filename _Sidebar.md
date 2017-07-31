@@ -12,6 +12,7 @@
     * **Template**
       * **[VM](https://github.com/Badgerati/Fogg/wiki/VM-Template)**
       * **[VPN](https://github.com/Badgerati/Fogg/wiki/VPN-Template)**
+    * **[Drives](https://github.com/Badgerati/Fogg/wiki/Drives)**
     * **[Provisioners](https://github.com/Badgerati/Fogg/wiki/Provisioners)**
     * **[Firewall Rules](https://github.com/Badgerati/Fogg/wiki/Firewall-Rules)**
     * **[OS](https://github.com/Badgerati/Fogg/wiki/OS)**
